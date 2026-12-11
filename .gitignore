@@ -1,0 +1,8 @@
+credentials.json
+token_*.json
+upload_log*.json
+upload_run_log.txt
+__pycache__/
+*.py[cod]
+.venv/
+venv/
